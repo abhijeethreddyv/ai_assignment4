@@ -1,0 +1,29 @@
+{
+  "description": "SEND + MORE = MONEY — Classic cryptarithmetic puzzle (Fig 5.2a, AIMA)",
+  "word1": "SEND",
+  "word2": "MORE",
+  "result": "MONEY",
+  "letters": ["S", "E", "N", "D", "M", "O", "R", "Y"],
+  "no_leading_zero": ["S", "M"],
+  "constraints": [
+    "Each letter maps to a unique digit 0–9",
+    "S ≠ 0  (SEND is a 4-digit number)",
+    "M ≠ 0  (MORE and MONEY start with M)",
+    "SEND + MORE = MONEY  (arithmetic constraint)"
+  ],
+  "expected_solution": {
+    "S": 9,
+    "E": 5,
+    "N": 6,
+    "D": 7,
+    "M": 1,
+    "O": 0,
+    "R": 8,
+    "Y": 2
+  },
+  "expected_arithmetic": {
+    "SEND":  9567,
+    "MORE":  1085,
+    "MONEY": 10652
+  }
+}

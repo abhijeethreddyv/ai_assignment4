@@ -1,0 +1,22 @@
+{
+  "variables": ["WA", "NT", "SA", "Q", "NSW", "V", "T"],
+  "colors": ["Red", "Green", "Blue"],
+  "neighbors": {
+    "WA":  ["NT", "SA"],
+    "NT":  ["WA", "SA", "Q"],
+    "SA":  ["WA", "NT", "Q", "NSW", "V"],
+    "Q":   ["NT", "SA", "NSW"],
+    "NSW": ["Q", "SA", "V"],
+    "V":   ["SA", "NSW"],
+    "T":   []
+  },
+  "notes": {
+    "WA":  "Western Australia",
+    "NT":  "Northern Territory",
+    "SA":  "South Australia",
+    "Q":   "Queensland",
+    "NSW": "New South Wales",
+    "V":   "Victoria",
+    "T":   "Tasmania (island — no land neighbors)"
+  }
+}
